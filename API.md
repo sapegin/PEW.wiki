@@ -258,11 +258,11 @@ innerBorderColor = "000000";
 
 ### Результат (full)
 
-![Пример addFrame full](http://sapegin.me/images/projects/pew/pew_full_frame.jpg)
+![](http://sapegin.me/images/projects/pew/pew_full_frame.jpg)
 
 ### Результат (fake)
 
-![Пример addFrame fake](http://sapegin.me/images/projects/pew/pew_fake_frame.jpg)
+![](http://sapegin.me/images/projects/pew/pew_fake_frame.jpg)
 
 
 ## addFrameSignature
