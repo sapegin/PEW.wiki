@@ -11,7 +11,7 @@ ExportScript(function() { /* your code */ });
 
 ## smartSharpen
 
-Sharps image using Smart Sharpen filter.
+Sharpens image using Smart Sharpen filter.
 
 ### Usage
 
@@ -23,28 +23,28 @@ smartSharpen(radius, amount, shadowAmount, highlightAmount, showDialogs)
 
 * `radius`
 
-  Значение параметра Radius фильтра Smart Sharpen (0—64)
+  Smart Sharpen Radius (0—64)
 
 * `amount`
 
-  Значение параметра Amount фильтра Smart Sharpen (1—500)
+  Smart Sharpen Amount (1—500)
 
 * `shadowAmount`
 
-  Значение параметра Shadow -> Fade Amount фильтра Smart Sharpen (0—100)
+  Smart Sharpen Shadow Fade Amount фильтра (0—100)
 
 * `highlightAmount`
 
-  Значение параметра Highlight -> Fade Amount фильтра Smart Sharpen (0—100)
+  Smart Sharpen Highlight Fade Amount фильтра (0—100)
 
-* `showDialogs=true` (_не обязательный_)
+* `showDialogs` (_optional_, `true` by default)
 
-  Показывать ли диалог Smart Sharpen (`true`, `false`)
+  Display Smart Sharpen window? (`true` or `false`)
 
 
 ## sharpenLab
 
-Повышение резкости в канале яркости (цветовая модель LAB).
+Sharpens image in lighthess chanel (LAB) using Unsharp Mask filter.
 
 ### Usage
 
@@ -57,12 +57,12 @@ sharpenLab(amount)
 
 * `amount`
 
-  Значение параметра Amount фильтра Unsharp Mask (1—500)
+  Unsharp Mask Amount (1—500)
 
 
 ## resizeImage
 
-Изменяет размер изображения, вписывая его в заданный прямоугольник или квадрат. Вызывает внутри себя `setScreenResolution`.
+Resizes image. Fills it into rectangle of specified size.
 
 ### Usage
 
@@ -74,20 +74,21 @@ resizeImage(maxWidth, maxHeight, squareSize)
 
 * `maxWidth`
 
-  Максимальная ширина изображения после изменения размеров.
+  Maximum image width.
 
 * `maxHeight`
 
-  Максимальная высота изображения после изменения размеров.
+  Maximum image height.
 
 * `squareSize`
 
-  Размер квадрата для квадратных изображений.
+  Maximum square length.
 
 
 ## saveAsJpeg
 
-Сохранение изображения в формате JPEG (с сохранением EXIF). Папка для сохраняемого изображения будет создана автоматические, если её нет.
+Saves image as JPEG (preserves EXIF).
+
 
 ### Usage
 
@@ -99,25 +100,25 @@ saveAsJpeg(fileName, quality)
 
 * `fileName`
 
-  Имя файла.
+  File name
 
 * `quality`
 
-  Качество (1—12, 1 — наихудшее, 12 — наилучшее).
+  Quality (1—12, 1 — worst, 12 — best).
 
 
-### Пример
+### Example
 
 ```javascript
-// Сохраняем файл в JPEG в папку Web и суффиксом (слово добавляемое в конец имени файла,
-// чтобы можно было сохранить в одну папку несколько версий одной фотографии) web. Качество -- 10.
+// Save file as <outDir>/Web/<filename>_web.jpg with quality of 10.
 saveAsJpeg(getFilePath("Web", "web"), 10);
 ```
 
 
 ## saveForWeb
 
-Сохранение изображения в формате JPEG (без сохранения EXIF и прочих метаданных). Папка для сохраняемого изображения будет создана автоматические, если её нет.
+Saves image as JPEG (removes EXIF).
+
 
 ### Usage
 
@@ -129,20 +130,20 @@ saveForWeb(fileName, quality, dialogs)
 
 * `fileName`
 
-  Имя файла.
+  File name.
 
 * `quality`
 
-  Качество (1—12, 1 — наихудшее, 12 — наилучшее).
+  Quality (1—12, 1 — worst, 12 — best).
 
 * `dialogs`
 
-  Показывать ли диалог Save for Web (`true`, `false`).
+  Display Save for Web window? (`true` or `false`).
 
 
 ## saveAsTiff
 
-Сохранение изображения в формате TIFF. Папка для сохраняемого изображения будет создана автоматические, если её нет.
+Saves image as TIFF.
 
 ### Usage
 
@@ -154,12 +155,12 @@ saveAsTiff(fileName)
 
 * `fileName`
 
-  Имя файла.
+  File name.
 
 
 ## setResolution
 
-Устанавливает разрешение файла.
+Sets file resolution (in dpi).
 
 ### Usage
 
@@ -171,12 +172,12 @@ setResolution(resolution)
 
 * `resolution`
 
-  Разрешение (в dpi).
+  Resolution (dpi).
 	
 
 ## setScreenResolution	
 
-Устанавливает разрешение файла в 72 dpi.
+Sets file resolution to 72 dpi.
 
 ### Usage
 
@@ -187,7 +188,7 @@ setScreenResolution()
 
 ## setPrintResolution
 
-Устанавливает разрешение файла в 300 dpi.
+Sets file resolution to 300 dpi.
 	
 ### Usage
 
@@ -198,7 +199,7 @@ setPrintResolution()
 
 ## convertProfile
 
-Конвертирует документ в заданный цветовой профиль.
+Converts file to specified color profile.
 
 ### Usage
 
@@ -208,26 +209,26 @@ convertProfile(profileId)
 
 ### Parameters
 
-* `profileId="srgb"` (_не обязательный_)
+* `profileId` (_optional_, `"srgb"` by default)
 
-  Профиль (`"adobe"` — Adobe RGB (1998), `"srgb"` — sRGB IEC61966-2.1)
+  Profile (`"adobe"` — Adobe RGB (1998), `"srgb"` — sRGB IEC61966-2.1)
 
-### Примеры
+### Examples
 
 ```javascript
-// Конвертирование в AdobeRGB
+// Convert to AdobeRGB
 convertProfile("adobe")
 ```
 
 ```javascript
-// Конвертирование в sRGB
+// Convert to sRGB
 convertProfile()
 ```
 
 
 ## addFrame
 
-Вставка рамки.
+Adds frame.
 
 ### Usage
 
@@ -235,7 +236,7 @@ convertProfile()
 addFrame()
 ```	
 
-### Параметры конфигурационного файла
+### Used config file parameters
 
 ```javascript
 // Толщина рамки (в пикселях)
@@ -265,7 +266,7 @@ innerBorderColor = "000000";
 
 ## addFrameSignature
 
-Вставка подписи на толстую рамку.
+Adds signature to frame.
 
 ### Usage
 
@@ -273,36 +274,36 @@ innerBorderColor = "000000";
 addFrameSignature()
 ```
 
-### Параметры конфигурационного файла
+### Used config file parameters
 
 ```javascript
-// Отступ сверху от края рамки
+// Padding from frame top
 frameSignaturePaddingTop = 1;
 
-// Шрифт
+// Font
 frameSignatureFont = "Verdana";
 
-// Размер шрифта (в пунктах)
+// Font size (pt)
 frameSignatureFontSize = 11.0;
 
-// Сглаживание (AntiAlias.CRISP, AntiAlias.NONE, AntiAlias.SHARP, AntiAlias.SMOOTH, AntiAlias.STRONG)
+// Anti-aliasing (AntiAlias.CRISP, AntiAlias.NONE, AntiAlias.SHARP, AntiAlias.SMOOTH, AntiAlias.STRONG)
 frameSignatureAA = AntiAlias.SHARP;
 
-// Жирность (true, false)
+// Bold? (true|false)
 frameSignatureBold = false;
 
-// Цвет текста (значение HEX)
+// Color (HEX value)
 frameSignatureColor = "999999";
 ```
 
-### Результат
+### Result
 
-![Пример addFrameSignature](http://sapegin.me/images/projects/pew/pew_frame_signature.jpg)
+![addFrameSignature Example](http://sapegin.me/images/projects/pew/pew_frame_signature.jpg)
 
 
 ## addThinFrame
 
-Вставка тонкой рамки вокруг изображения.
+Adds thin frame.
 
 ### Usage
 
@@ -310,28 +311,28 @@ frameSignatureColor = "999999";
 addThinFrame()
 ```	
 
-### Параметры конфигурационного файла
+### Used config file parameters
 
 ```javascript
-// Толщина рамки (в пикселях)
+// Frame size (px)
 innerBorderThickness = 0;
 
-// Цвет рамки (значение HEX)
+// Frame color (HEX value)
 innerBorderColor = "000000";
 ```	
 
-### Результат
+### Result
 
-![Пример addThinFrame](http://sapegin.me/images/projects/pew/pew_thin_frame.jpg)
+![addThinFrame Example](http://sapegin.me/images/projects/pew/pew_thin_frame.jpg)
 
 
 ## addInSignature
 
-Вставка подписи внутрь изображения. Требует подключения файла `Include/selectSignatureParams.jsx`.
+Adds signature to image. Requires `Include/selectSignatureParams.jsx` file (see example below).
 
-Положение (один из четырёх углов), яркость и прозрачность подписи выбираются через окно параметров:
+You can choose position and brightness of the signature.
 
-![Диалог addInSignature](http://sapegin.me/images/projects/pew/pew_in_signature_dialog.jpg)
+![addInSignature Window](http://sapegin.ru/images/projects/pew/pew_in_signature_dialog.png)
 
 ### Usage
 
@@ -341,33 +342,33 @@ innerBorderColor = "000000";
 addInSignature()
 ```
 
-### Параметры конфигурационного файла
+### Used config file parameters
 
 ```javascript
-// Шрифт
+// Font
 inSignatureFont = "Verdana";
 
-// Размер шрифта (в пунктах)
+// Font size (pt)
 inSignatureFontSize = 11.0;
 
-// Сглаживание (AntiAlias.CRISP, AntiAlias.NONE, AntiAlias.SHARP, AntiAlias.SMOOTH, AntiAlias.STRONG)
+// Anti-aliasing (AntiAlias.CRISP, AntiAlias.NONE, AntiAlias.SHARP, AntiAlias.SMOOTH, AntiAlias.STRONG)
 inSignatureAA = AntiAlias.SHARP;
 
-// Жирность (true, false)
+// Bold? (true|false)
 inSignatureBold = false;
 
-// Цвет текста (значение HEX)
+// Color (HEX value)
 inSignatureColor = "999999";
 ```	
 
-### Результат
+### Result
 
-![Пример addInSignature](http://sapegin.me/images/projects/pew/pew_in_signature.jpg)
+![addInSignature Example](http://sapegin.me/images/projects/pew/pew_in_signature.jpg)
 
 
 ## getFilePath
 
-Вспомогательная функция. Генерация пути и имени сохраняемого документа.
+Generates path to saved image.
 
 ### Usage
 
@@ -379,20 +380,20 @@ getFilePath(dir, suffix, inSessionDir)
 
 * `dir`
 
-  Путь.
+  Path.
 
-* `suffix=""` (_не обязательный_)
+* `suffix` (_optional_, none by default)
 
-  Суффикс (слово добавляемое в конец имени файла, чтобы отличать одну версию файла от другой).
+  Suffix (e. g. `filename_<suffix>.jpg`).
 
-* `inSessionDir=false` (_не обязательный_)
+* `inSessionDir` (_optional_, `false` by default)
 
-  Сохранять ли файлы в подпапку папки dir с именем сессии (имя папки, в которой находится исходная фотография) (`true`, `false`)
+  Save file in session directory (`<outDir>/Web/<session>/<filename>.jpg`)? Session folder has the same name as folder with original file.
 
 
 ## getXmpField
 
-Возвращает значение поля XMP.
+Returns XMP field value.
 
 ### Usage
 
@@ -403,11 +404,11 @@ getXmpField(tag)
 ### Parameters
 
 * `tag`
-  Имя тега.
+  Tag name.
 
-### Пример
+### Example
 
 ```javascript
-// Получение поля IPTC/Location, которое почему-то нельзя получить стандартными средствами
+// Returns IPTC/Location value
 getXmpField("Iptc4xmpCore:Location")
 ```
