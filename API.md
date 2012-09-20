@@ -1,13 +1,13 @@
-# Описание функций Photoshop Export Workflow
+# Photoshop Export Workflow API
 
 ## ExportScript
 
-Оболочка сценария экспорта. Каждый сценарий должен передаваться в эту функцию. Настраивает среду и создаёт копию текущего документа. После выполнения необходимых действий закрывает временный документ и восстанавливает среду.
+Script runner. Should be used to wrap your own code. Creates a temporarily document duplicate, runs your script and closes duplicate.
 
-### Вызов
+### Usage
 
 ```javascript
-ExportScript(function() { /* необходимые операции */ });
+ExportScript(function() { /* your code */ });
 ```
 
 
