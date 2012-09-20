@@ -1,5 +1,3 @@
-# Photoshop Export Workflow API
-
 ## ExportScript
 
 Script runner. Should be used to wrap your own code. Creates a temporarily document duplicate, runs your script and closes duplicate.
