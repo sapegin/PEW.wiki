@@ -253,7 +253,7 @@ innerBorderThickness = 0;
 
 // Цвет тонкой рамки (значение HEX)
 innerBorderColor = "000000";
-```	
+```
 
 ### Результат (full)
 
