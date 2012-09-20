@@ -11,15 +11,15 @@ ExportScript(function() { /* your code */ });
 
 ## smartSharpen
 
-Повышение резкости с помощью фильтра Smart Sharpen.
+Sharps image using Smart Sharpen filter.
 
-### Вызов
+### Usage
 
 ```javascript
 smartSharpen(radius, amount, shadowAmount, highlightAmount, showDialogs)
 ```
 
-### Параметры	
+### Parameters
 
 * `radius`
 
@@ -46,13 +46,13 @@ smartSharpen(radius, amount, shadowAmount, highlightAmount, showDialogs)
 
 Повышение резкости в канале яркости (цветовая модель LAB).
 
-### Вызов
+### Usage
 
 ```javascript
 sharpenLab(amount)
 ```
 
-### Параметры
+### Parameters
 
 
 * `amount`
@@ -64,13 +64,13 @@ sharpenLab(amount)
 
 Изменяет размер изображения, вписывая его в заданный прямоугольник или квадрат. Вызывает внутри себя `setScreenResolution`.
 
-### Вызов
+### Usage
 
 ```javascript
 resizeImage(maxWidth, maxHeight, squareSize)
 ```
 
-### Параметры	
+### Parameters
 
 * `maxWidth`
 
@@ -89,13 +89,13 @@ resizeImage(maxWidth, maxHeight, squareSize)
 
 Сохранение изображения в формате JPEG (с сохранением EXIF). Папка для сохраняемого изображения будет создана автоматические, если её нет.
 
-### Вызов
+### Usage
 
 ```javascript
 saveAsJpeg(fileName, quality)
 ```
 
-### Параметры	
+### Parameters
 
 * `fileName`
 
@@ -119,13 +119,13 @@ saveAsJpeg(getFilePath("Web", "web"), 10);
 
 Сохранение изображения в формате JPEG (без сохранения EXIF и прочих метаданных). Папка для сохраняемого изображения будет создана автоматические, если её нет.
 
-### Вызов
+### Usage
 
 ```javascript
 saveForWeb(fileName, quality, dialogs)
 ```
 
-### Параметры	
+### Parameters
 
 * `fileName`
 
@@ -144,13 +144,13 @@ saveForWeb(fileName, quality, dialogs)
 
 Сохранение изображения в формате TIFF. Папка для сохраняемого изображения будет создана автоматические, если её нет.
 
-### Вызов
+### Usage
 
 ```javascript
 saveAsTiff(fileName)
 ```
 
-### Параметры	
+### Parameters
 
 * `fileName`
 
@@ -161,13 +161,13 @@ saveAsTiff(fileName)
 
 Устанавливает разрешение файла.
 
-### Вызов
+### Usage
 
 ```javascript
 setResolution(resolution)
 ```
 
-### Параметры	
+### Parameters
 
 * `resolution`
 
@@ -178,7 +178,7 @@ setResolution(resolution)
 
 Устанавливает разрешение файла в 72 dpi.
 
-### Вызов
+### Usage
 
 ```javascript
 setScreenResolution()
@@ -189,7 +189,7 @@ setScreenResolution()
 
 Устанавливает разрешение файла в 300 dpi.
 	
-### Вызов
+### Usage
 
 ```javascript
 setPrintResolution()
@@ -200,13 +200,13 @@ setPrintResolution()
 
 Конвертирует документ в заданный цветовой профиль.
 
-### Вызов
+### Usage
 
 ```javascript
 convertProfile(profileId)
 ```
 
-### Параметры	
+### Parameters
 
 * `profileId="srgb"` (_не обязательный_)
 
@@ -229,7 +229,7 @@ convertProfile()
 
 Вставка рамки.
 
-### Вызов
+### Usage
 
 ```javascript
 addFrame()
@@ -267,7 +267,7 @@ innerBorderColor = "000000";
 
 Вставка подписи на толстую рамку.
 
-### Вызов
+### Usage
 
 ```javascript
 addFrameSignature()
@@ -304,7 +304,7 @@ frameSignatureColor = "999999";
 
 Вставка тонкой рамки вокруг изображения.
 
-### Вызов
+### Usage
 
 ```javascript
 addThinFrame()
@@ -333,7 +333,7 @@ innerBorderColor = "000000";
 
 ![Диалог addInSignature](http://sapegin.me/images/projects/pew/pew_in_signature_dialog.jpg)
 
-### Вызов
+### Usage
 
 ```javascript
 #include "Include/selectSignatureParams.jsx"
@@ -369,13 +369,13 @@ inSignatureColor = "999999";
 
 Вспомогательная функция. Генерация пути и имени сохраняемого документа.
 
-### Вызов
+### Usage
 
 ```javascript
 getFilePath(dir, suffix, inSessionDir)
 ```
 
-### Параметры	
+### Parameters
 
 * `dir`
 
@@ -394,13 +394,13 @@ getFilePath(dir, suffix, inSessionDir)
 
 Возвращает значение поля XMP.
 
-### Вызов
+### Usage
 
 ```javascript
 getXmpField(tag)
 ```
 
-### Параметры	
+### Parameters
 
 * `tag`
   Имя тега.
