@@ -239,27 +239,27 @@ addFrame()
 ### Used config file parameters
 
 ```javascript
-// Толщина рамки (в пикселях)
+// Frame size (px)
 outerBorderThickness = 18;
 
-// Цвет рамки (значение HEX)
+// Color (HEX value)
 outerBorderColor = "FFFFFF"
 
-// Тип рамки (full - полная, fake - только снизу)
+// Frame type (`"full"` — all sides, `"fake"` — bottom only)
 outerBorderType = "full"
 
-// Толщина тонкой рамки (в пикселях)
+// Thin frame size (px)
 innerBorderThickness = 0;
 
-// Цвет тонкой рамки (значение HEX)
+// Thin frame color (HEX value)
 innerBorderColor = "000000";
 ```
 
-### Результат (full)
+### Result (full)
 
 ![](http://sapegin.me/images/projects/pew/pew_full_frame.jpg)
 
-### Результат (fake)
+### Result (fake)
 
 ![](http://sapegin.me/images/projects/pew/pew_fake_frame.jpg)
 
