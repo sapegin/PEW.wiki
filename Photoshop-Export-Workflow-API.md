@@ -234,7 +234,7 @@ Adds frame.
 
 ```javascript
 addFrame()
-```	
+```
 
 ### Used config file parameters
 
