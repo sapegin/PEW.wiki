@@ -309,7 +309,7 @@ Adds thin frame.
 
 ```javascript
 addThinFrame()
-```	
+```
 
 ### Used config file parameters
 
@@ -319,7 +319,7 @@ innerBorderThickness = 0;
 
 // Frame color (HEX value)
 innerBorderColor = "000000";
-```	
+```
 
 ### Result
 
@@ -359,7 +359,7 @@ inSignatureBold = false;
 
 // Color (HEX value)
 inSignatureColor = "999999";
-```	
+```
 
 ### Result
 
