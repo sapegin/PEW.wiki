@@ -257,11 +257,11 @@ innerBorderColor = "000000";
 
 ### Result (full)
 
-![](http://sapegin.me/images/projects/pew/pew_full_frame.jpg)
+![](http://wow.sapegin.me/1x3b3r150J1H/pew_full_frame.jpg)
 
 ### Result (fake)
 
-![](http://sapegin.me/images/projects/pew/pew_fake_frame.jpg)
+![](http://wow.sapegin.me/0y3J1s0a4213/pew_fake_frame.jpg)
 
 
 ## addFrameSignature
@@ -298,7 +298,7 @@ frameSignatureColor = "999999";
 
 ### Result
 
-![addFrameSignature Example](http://sapegin.me/images/projects/pew/pew_frame_signature.jpg)
+![addFrameSignature Example](http://wow.sapegin.me/1d0a3f091I2L/pew_frame_signature.jpg)
 
 
 ## addThinFrame
@@ -323,7 +323,7 @@ innerBorderColor = "000000";
 
 ### Result
 
-![addThinFrame Example](http://sapegin.me/images/projects/pew/pew_thin_frame.jpg)
+![addThinFrame Example](http://wow.sapegin.me/2w3C0W3z2o20/pew_thin_frame.jpg)
 
 
 ## addInSignature
@@ -332,7 +332,7 @@ Adds signature to image. Requires `Include/selectSignatureParams.jsx` file (see 
 
 You can choose position and brightness of the signature.
 
-![addInSignature Window](http://sapegin.ru/images/projects/pew/pew_in_signature_dialog.png)
+![addInSignature Window](http://wow.sapegin.me/2l34472q1B3x/pew_in_signature_dialog.png)
 
 ### Usage
 
@@ -363,7 +363,7 @@ inSignatureColor = "999999";
 
 ### Result
 
-![addInSignature Example](http://sapegin.me/images/projects/pew/pew_in_signature.jpg)
+![addInSignature Example](http://wow.sapegin.me/0X0F300c3v2r/pew_in_signature.jpg)
 
 
 ## getFilePath
